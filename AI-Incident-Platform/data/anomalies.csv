@@ -1,0 +1,4 @@
+timestamp,service,cpu,memory,state,health,anomaly,severity
+2026-06-18 19:17:50.467667,load-generator,370.05,89.03,running,healthy,-1,CRITICAL
+2026-06-18 19:17:50.467698,otel-collector,103.89,53.19,running,unknown,-1,MEDIUM
+2026-06-18 19:18:03.005835,load-generator,120.91,87.38,running,healthy,-1,HIGH
